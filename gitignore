@@ -1,0 +1,11 @@
+# Banco gerado (a fonte dos dados é o CSV)
+*.db
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# Segredos
+.env
